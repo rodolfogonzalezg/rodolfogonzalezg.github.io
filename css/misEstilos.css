@@ -1,0 +1,59 @@
+body {
+    background-color: #EAEFEF;
+}
+
+.titulo {
+    font-family: monospace;
+    background-color: #576A8F;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
+}
+
+.linea {
+    border: none;
+    height: 1px;
+    /* Set the hr color */
+    color: #fff;
+    /* old IE */
+    background-color: #fff;
+    /* Modern Browsers */
+}
+
+.analistas{
+    font-family: monospace;
+    color: #fff;
+}
+
+.titulo h1 {
+    color: white;
+}
+
+.titulo h4 {
+    color: white;
+}
+
+.footer-link {
+    color: #f8f9fa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #0d6efd;
+}
+
+.social-icon {
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 50%;
+    text-align: center;
+    color: #fff;
+    display: inline-block;
+    margin: 0 8px;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-3px);
+    color: #fff;
+}
